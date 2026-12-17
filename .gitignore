@@ -1,0 +1,26 @@
+
+# Maven build files
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Uploaded user images
+uploads/*
+!uploads/.gitkeep
+
+# Local environment secrets
+.env
+.env.*
+.vscode/
+.env.*
